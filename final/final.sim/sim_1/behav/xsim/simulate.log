@@ -1,0 +1,9 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+===== Sobel simulation complete =====
+Valid output samples: 1028
+Binary-output pass count: 1028
+Binary-output fail count: 0
+Detected edge samples (data_out == 0): 429
+RESULT: PASS
+$finish called at time : 83480 ns : File "D:/xilinx/final/final.srcs/sim_1/new/tb_sobel.v" Line 111

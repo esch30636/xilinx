@@ -1,0 +1,84 @@
+
+*** Running vivado
+    with args -log top_sobel.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_sobel.tcl
+
+
+****** Vivado v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source top_sobel.tcl -notrace
+Command: synth_design -top top_sobel -part xc7a35tftg256-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 51004 
+WARNING: [Synth 8-2507] parameter declaration becomes local in divider with formal parameter declaration list [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/divider.v:23]
+WARNING: [Synth 8-2507] parameter declaration becomes local in divider with formal parameter declaration list [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/divider.v:37]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 443.457 ; gain = 111.020
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_sobel' [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/top_sobel.v:18]
+	Parameter CLK_FREQ bound to: 25000000 - type: integer 
+	Parameter TFT_CLK_FREQ bound to: 7000 - type: integer 
+	Parameter IMG_WIDTH bound to: 100 - type: integer 
+	Parameter IMG_HEIGHT bound to: 100 - type: integer 
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter THRESHOLD bound to: 8'b00100011 
+INFO: [Synth 8-6157] synthesizing module 'divider' [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/divider.v:11]
+	Parameter CLK_FREQ bound to: 25000000 - type: integer 
+	Parameter CLK_OUT_FREQ bound to: 7000 - type: integer 
+	Parameter N bound to: 1784 - type: integer 
+	Parameter M bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'divider' (1#1) [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/divider.v:11]
+INFO: [Synth 8-6157] synthesizing module 'data_gen' [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/data_gen.v:12]
+	Parameter PIC_SIZE bound to: 14'b10011100010000 
+	Parameter DATA_FILE bound to: D:/xilinx/final/logo.txt - type: string 
+INFO: [Synth 8-5534] Detected attribute (* rom_style = "block" *) [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/data_gen.v:28]
+INFO: [Synth 8-3876] $readmem data file 'D:/xilinx/final/logo.txt' is read successfully [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/data_gen.v:31]
+INFO: [Synth 8-6155] done synthesizing module 'data_gen' (2#1) [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/data_gen.v:12]
+INFO: [Synth 8-6157] synthesizing module 'sobel_core' [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/sobel_core.v:19]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter BLACK bound to: 8'b00000000 
+	Parameter WHITE bound to: 8'b11111111 
+INFO: [Synth 8-6157] synthesizing module 'line_buffer' [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/line_buffer.v:9]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter LINE_LENGTH bound to: 100 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'line_buffer' (3#1) [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/line_buffer.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'sobel_core' (4#1) [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/sobel_core.v:19]
+INFO: [Synth 8-6157] synthesizing module 'vga_pic' [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/vga_pic.v:27]
+	Parameter H_VALID bound to: 10'b0101000000 
+	Parameter V_VALID bound to: 10'b0011110000 
+	Parameter H_PIC bound to: 10'b0001100100 
+	Parameter W_PIC bound to: 10'b0001100100 
+	Parameter PIC_SIZE bound to: 14'b10011100010000 
+	Parameter X_CENTER_START bound to: 109 - type: integer 
+	Parameter X_CENTER_END bound to: 210 - type: integer 
+	Parameter Y_CENTER_START bound to: 69 - type: integer 
+	Parameter Y_CENTER_END bound to: 170 - type: integer 
+	Parameter RED bound to: 16'b1111100000000000 
+	Parameter ORANGE bound to: 16'b1111110000000000 
+	Parameter YELLOW bound to: 16'b1111111111100000 
+	Parameter GREEN bound to: 16'b0000011111100000 
+	Parameter CYAN bound to: 16'b0000011111111111 
+	Parameter BLUE bound to: 16'b0000000000011111 
+	Parameter PURPLE bound to: 16'b1111100000011111 
+	Parameter BLACK bound to: 16'b0000000000000000 
+	Parameter WHITE bound to: 16'b1111111111111111 
+	Parameter GRAY bound to: 16'b1101011010011010 
+ERROR: [Synth 8-439] module 'bram_sdp' not found [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/vga_pic.v:110]
+	Parameter DEPTH bound to: 32'sb00000000000000000100000000000000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000000001000 
+	Parameter ADDR_WIDTH bound to: 32'sb00000000000000000000000000001110 
+ERROR: [Synth 8-6156] failed synthesizing module 'vga_pic' [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/vga_pic.v:27]
+ERROR: [Synth 8-6156] failed synthesizing module 'top_sobel' [D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/top_sobel.v:18]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 491.184 ; gain = 158.746
+---------------------------------------------------------------------------------
+RTL Elaboration failed
+INFO: [Common 17-83] Releasing license: Synthesis
+14 Infos, 2 Warnings, 0 Critical Warnings and 4 Errors encountered.
+synth_design failed
+INFO: [Common 17-206] Exiting Vivado at Sat Jul  4 17:05:48 2026...

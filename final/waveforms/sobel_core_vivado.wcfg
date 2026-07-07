@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_sobel_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_sobel" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="83480000001fs"></ZoomEndTime>
+      <Cursor1Time time="83480000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="175"></NameColumnWidth>
+      <ValueColumnWidth column_width="144"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="32" />
+   <wvobject fp_name="/tb_sobel/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/data" type="array">
+      <obj_property name="ElementShortName">data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/valid" type="logic">
+      <obj_property name="ElementShortName">valid</obj_property>
+      <obj_property name="ObjectShortName">valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/data_out" type="array">
+      <obj_property name="ElementShortName">data_out[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/data_out_valid" type="logic">
+      <obj_property name="ElementShortName">data_out_valid</obj_property>
+      <obj_property name="ObjectShortName">data_out_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/x" type="array">
+      <obj_property name="ElementShortName">x[31:0]</obj_property>
+      <obj_property name="ObjectShortName">x[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/y" type="array">
+      <obj_property name="ElementShortName">y[31:0]</obj_property>
+      <obj_property name="ObjectShortName">y[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/pass_cnt" type="array">
+      <obj_property name="ElementShortName">pass_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pass_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/fail_cnt" type="array">
+      <obj_property name="ElementShortName">fail_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fail_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/edge_cnt" type="array">
+      <obj_property name="ElementShortName">edge_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">edge_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/IMG_WIDTH" type="array">
+      <obj_property name="ElementShortName">IMG_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">IMG_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/THRESHOLD" type="array">
+      <obj_property name="ElementShortName">THRESHOLD[7:0]</obj_property>
+      <obj_property name="ObjectShortName">THRESHOLD[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/line0_data" type="array">
+      <obj_property name="ElementShortName">line0_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">line0_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/line1_data" type="array">
+      <obj_property name="ElementShortName">line1_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">line1_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/line2_data" type="array">
+      <obj_property name="ElementShortName">line2_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">line2_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/row0_col0" type="array">
+      <obj_property name="ElementShortName">row0_col0[7:0]</obj_property>
+      <obj_property name="ObjectShortName">row0_col0[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/row0_col1" type="array">
+      <obj_property name="ElementShortName">row0_col1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">row0_col1[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/row0_col2" type="array">
+      <obj_property name="ElementShortName">row0_col2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">row0_col2[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/row1_col0" type="array">
+      <obj_property name="ElementShortName">row1_col0[7:0]</obj_property>
+      <obj_property name="ObjectShortName">row1_col0[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/row1_col1" type="array">
+      <obj_property name="ElementShortName">row1_col1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">row1_col1[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/row1_col2" type="array">
+      <obj_property name="ElementShortName">row1_col2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">row1_col2[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/row2_col0" type="array">
+      <obj_property name="ElementShortName">row2_col0[7:0]</obj_property>
+      <obj_property name="ObjectShortName">row2_col0[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/row2_col1" type="array">
+      <obj_property name="ElementShortName">row2_col1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">row2_col1[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/row2_col2" type="array">
+      <obj_property name="ElementShortName">row2_col2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">row2_col2[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/data_in_valid_d1" type="logic">
+      <obj_property name="ElementShortName">data_in_valid_d1</obj_property>
+      <obj_property name="ObjectShortName">data_in_valid_d1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/data_in_valid_d2" type="logic">
+      <obj_property name="ElementShortName">data_in_valid_d2</obj_property>
+      <obj_property name="ObjectShortName">data_in_valid_d2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/data_in_valid_d3" type="logic">
+      <obj_property name="ElementShortName">data_in_valid_d3</obj_property>
+      <obj_property name="ObjectShortName">data_in_valid_d3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/Gx_absolute" type="array">
+      <obj_property name="ElementShortName">Gx_absolute[9:0]</obj_property>
+      <obj_property name="ObjectShortName">Gx_absolute[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/Gy_absolute" type="array">
+      <obj_property name="ElementShortName">Gy_absolute[9:0]</obj_property>
+      <obj_property name="ObjectShortName">Gy_absolute[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sobel/u_sobel_core/gradient_sum" type="array">
+      <obj_property name="ElementShortName">gradient_sum[10:0]</obj_property>
+      <obj_property name="ObjectShortName">gradient_sum[10:0]</obj_property>
+   </wvobject>
+</wave_config>

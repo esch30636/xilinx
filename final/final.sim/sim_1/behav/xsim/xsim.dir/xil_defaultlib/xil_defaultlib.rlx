@@ -1,0 +1,8 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/line_buffer.v,1781786064,verilog,,D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/sobel_core.v,,line_buffer,,,,,,,,
+D:/Legion/Downloads/教学资料/06课：基于Sobel 算子边缘检测的FPGA 算法/课程设计_完整方案/src/sobel_core.v,1781786332,verilog,,D:/xilinx/final/final.srcs/sim_1/new/tb_sobel.v,,sobel_core,,,,,,,,
+D:/xilinx/final/final.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,
+D:/xilinx/final/final.srcs/sim_1/new/tb_sobel.v,1783155249,verilog,,,,tb_sobel,,,,,,,,
